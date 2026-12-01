@@ -59,6 +59,18 @@ $('#vform').onsubmit=async e=>{
   }catch(err){m.className='msg err';m.textContent=err.message}
 };
 
+// paid intern form
+$('#heard').onchange=e=>{$('#heardOther').style.display=e.target.value==='Other'?'block':'none'};
+$('#internform').onsubmit=async e=>{
+  e.preventDefault();const m=$('#internmsg'),b=e.target.querySelector('button');m.className='msg';m.textContent='Sending...';b.disabled=true;
+  try{
+    const r=await fetch('/api/intern',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});
+    const j=await r.json();if(!r.ok)throw new Error(j.error);
+    m.className='msg ok';m.textContent='Thank you! Your application has been received. Check your email for confirmation.';e.target.reset();$('#heardOther').style.display='none';
+  }catch(err){m.className='msg err';m.textContent=err.message||'Something went wrong'}
+  b.disabled=false;
+};
+
 // scroll reveal
 let io;function observe(){io=io||new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el))}
 observe();
