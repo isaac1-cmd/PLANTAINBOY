@@ -18,7 +18,7 @@
   <a href="#top"><img src="img/logo.png" alt="Plantain Boy Experience"></a>
   <button class="burger" id="burger" aria-label="Menu">Menu</button>
   <div class="links" id="links">
-    <a href="#about">About</a><a href="#experience">Experience</a><a href="#vendors">Vendors</a><a href="#intern">Paid Intern</a><a href="#tickets">Tickets</a><a href="#partners">Partners</a><a href="#faq">FAQ</a>
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="vendors.html">Vendors</a><a href="intern.html">Paid Intern</a><a href="#tickets">Tickets</a><a href="#partners">Partners</a><a href="#faq">FAQ</a>
     <a href="#tickets" class="btn">Get Tickets</a>
   </div>
 </div></nav>
@@ -32,7 +32,7 @@
     <div><b id="cd">00</b><small>Days</small></div><div><b id="ch">00</b><small>Hours</small></div>
     <div><b id="cm">00</b><small>Mins</small></div><div><b id="cs">00</b><small>Secs</small></div>
   </div>
-  <div class="cta"><a href="#tickets" class="btn">Get Your Tickets</a><a href="#vendors" class="btn ghost">Become a Vendor</a></div>
+  <div class="cta"><a href="#tickets" class="btn">Get Your Tickets</a></div>
 </div></header>
 
 <div class="marq"><div id="marq"></div></div>
@@ -60,59 +60,6 @@
   </div>
 </div></section>
 
-<section id="vendors" class="vend"><div class="wrap two">
-  <div class="reveal">
-    <span class="eyebrow">Vendors</span>
-    <h2 class="d">Sell to <em>thousands</em> in one day.</h2>
-    <p style="color:#d8d2c4;font-size:18px">Showcase your brand to a hungry, excited crowd. Booths are limited and go fast — apply and the DE GUIDE FAMILY team will reach out with packages and pricing.</p>
-    <div class="chips"><span>Food</span><span>Drinks</span><span>Fashion</span><span>Beauty</span><span>Art & Crafts</span><span>Others</span></div>
-    <img src="img/booths.jpg" alt="Vendor booths" style="border-radius:24px;border:4px solid var(--o)" loading="lazy">
-  </div>
-  <form class="vform reveal" id="vform">
-    <h3>Apply as a vendor</h3>
-    <input name="business" placeholder="Business name" required>
-    <div class="row2"><input name="name" placeholder="Your name" required><input name="phone" placeholder="Phone"></div>
-    <input name="email" type="email" placeholder="Email" required>
-    <select name="category"><option>Food</option><option>Drinks</option><option>Fashion</option><option>Beauty</option><option>Art & Crafts</option><option>Other</option></select>
-    <textarea name="message" rows="3" placeholder="Tell us about what you sell"></textarea>
-    <button class="btn o" style="width:100%">Send application</button>
-    <div class="msg" id="vmsg"></div>
-  </form>
-</div></section>
-
-<section id="intern"><div class="wrap two">
-  <div class="reveal">
-    <span class="eyebrow">Paid Internship</span>
-    <h2 class="d">Become a <em>paid intern.</em></h2>
-    <p style="color:#d8d2c4;font-size:18px">Work with our team to deliver the event and earn while you learn. This is a paid internship, with real responsibilities and hands-on experience in event management.</p>
-    <div class="chips"><span>Media and content</span><span>Ushers</span><span>Ticketing</span><span>Event coordination</span><span>Hospitality</span><span>Security and crowd control</span><span>Vendor support</span><span>Logistics</span></div>
-    <p style="color:var(--mut)">Fill in the form and tell us where you would like to be placed. Stipend details are shared with shortlisted applicants. Places are limited.</p>
-  </div>
-  <form class="vform reveal" id="internform">
-    <h3>Internship application</h3>
-    <input name="name" placeholder="Full name" required autocomplete="name">
-    <div class="row2"><input name="phone" type="tel" placeholder="Phone number" required autocomplete="tel"><input name="email" type="email" placeholder="Email" required autocomplete="email"></div>
-    <div class="row2">
-      <select name="age"><option>18 - 24</option><option>25 - 30</option><option>31 and above</option><option>Under 18 (parent permission needed)</option></select>
-      <input name="education" placeholder="School or occupation">
-    </div>
-    <label>Where would you like to be placed? (first choice)</label>
-    <select name="placement" required><option value="">Select a placement</option><option>Media and content</option><option>Ushers and guest support</option><option>Ticketing and check-in</option><option>Event coordination</option><option>Hospitality</option><option>Security and crowd control</option><option>Vendor support</option><option>Photography and videography</option><option>Social media and promotion</option><option>Stage and technical support</option><option>Logistics and setup</option><option>Cleaning and sanitation</option><option>Any role</option></select>
-    <label>Second choice (optional)</label>
-    <select name="placement2"><option value="">None</option><option>Media and content</option><option>Ushers and guest support</option><option>Ticketing and check-in</option><option>Event coordination</option><option>Hospitality</option><option>Security and crowd control</option><option>Vendor support</option><option>Photography and videography</option><option>Social media and promotion</option><option>Stage and technical support</option><option>Logistics and setup</option><option>Cleaning and sanitation</option></select>
-    <label>Your experience level</label>
-    <select name="level"><option>No experience yet</option><option>Some experience</option><option>Experienced</option></select>
-    <textarea name="experience" rows="3" placeholder="Tell us about your experience (events, work, school projects, volunteering). If none, tell us what skills you can bring."></textarea>
-    <label>How did you hear about us?</label>
-    <select name="heard" id="heard" required><option value="">Select one</option><option>Instagram</option><option>TikTok</option><option>X / Twitter</option><option>WhatsApp</option><option>Facebook</option><option>Friend or family</option><option>Radio</option><option>Poster or flyer</option><option>Other</option></select>
-    <input name="heardOther" id="heardOther" placeholder="Please tell us where" style="display:none">
-    <input name="availability" placeholder="Availability (for example: setup day and event day)">
-    <textarea name="why" rows="2" placeholder="Why do you want to join the team?"></textarea>
-    <button class="btn" style="width:100%">Submit application</button>
-    <div class="msg" id="internmsg"></div>
-  </form>
-</div></section>
-
 <section class="tix" id="tickets"><div class="wrap">
   <span class="eyebrow">Tickets</span>
   <h2 class="d">Choose your <em>ticket.</em></h2>
@@ -128,7 +75,7 @@
     <div><img src="img/dvanity2.jpg" alt="D’Vanity Premium Club PH"></div>
     <div><img src="img/blakmixed.jpg" alt="BLAKMIXED ENT"></div>
   </div>
-  <p style="margin-top:22px;color:var(--mut)">Want your brand here? <a href="#vendors" style="color:var(--y);font-weight:700">Partner with us →</a></p>
+  <p style="margin-top:22px;color:var(--mut)">Want your brand here? <a href="https://wa.me/2349027644878?text=Hello%2C%20I%20would%20like%20to%20partner%20with%20Plantain%20Boy%20Experience" style="color:var(--y);font-weight:700" target="_blank" rel="noopener">Partner with us →</a></p>
 </div></section>
 
 <section id="faq" style="padding-top:0"><div class="wrap" style="max-width:820px">

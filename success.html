@@ -20,7 +20,7 @@ async function go(n){
     if(!r.ok){if(n<5){setTimeout(()=>go(n+1),2500);return}throw 0}
     if(first)sessionStorage['sent_'+ref]=1;
     h.textContent=`You're in, ${j.name.split(' ')[0]}!`;
-    p.textContent=`We've emailed your ticket to ${j.email} from BLAKMIXED ENT. Screenshot the QR code below as a backup.`;
+    p.textContent=`We've emailed your ticket to ${j.email} from DE GUIDE FAMILY. Screenshot the QR code below as a backup.`;
     rc.innerHTML=`<div class="rc"><b>RECEIPT</b><br>Reference: <b>${j.reference}</b><br>Name: ${j.name}<br>Email: ${j.email}<br>Ticket: ${j.qty} × ${j.tier}<br>Amount paid: <b>₦${Number(j.amount).toLocaleString('en-NG')}</b><br>Status: Paid<br>Event: Plantain Boy Experience · 27 Dec 2026</div>`;prt.style.display='inline-block';
     out.innerHTML=j.tickets.map(t=>`<div class="t"><small>TICKET ${t.index} OF ${j.qty}</small><h3>${j.tier}</h3><div>${j.name}</div><img class="q" src="${t.qr}" alt="QR"><code>${t.code}</code><small style="display:block;text-align:center;color:#666">Show this QR at the gate</small></div>`).join('');
   }catch{h.textContent='Payment not confirmed';p.textContent='If you were charged, contact us with reference '+ref+'.'}
