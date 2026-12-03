@@ -145,3 +145,14 @@ label{font-size:13px;font-weight:700;color:var(--mut);display:block;margin-botto
 
 .wa{position:fixed;right:18px;bottom:18px;z-index:90;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.5);transition:transform .2s}
 .wa:hover{transform:scale(1.08)}
+
+nav img{width:auto;height:50px;object-fit:contain;border-radius:0}
+footer img{width:170px;border-radius:0}
+.hero img.logo{width:min(520px,86vw)}
+
+.pkgrid{grid-template-columns:repeat(4,1fr);gap:16px}
+.pkgrid .tick{padding:24px 20px}.pkgrid .tick h3{font-size:25px}.pkgrid .tick .price{font-size:30px}.pkgrid .tick li{font-size:14.5px}
+.pkgrid .tick::before,.pkgrid .tick::after{top:88px}
+.pkgrid .tick .btn{font-size:14px;padding:13px 16px}
+@media(max-width:1000px){.pkgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.pkgrid{grid-template-columns:1fr}}
